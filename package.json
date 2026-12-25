@@ -1,0 +1,48 @@
+{
+  "name": "kalkunet-core",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript formula engine for networking, finance, astronomy, and everyday technical calculators — powering kalkunet.com.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "calculator",
+    "cidr",
+    "subnet",
+    "finance",
+    "payment-fees",
+    "astronomy",
+    "moon-phase",
+    "typescript",
+    "zero-dependency",
+    "kalkunet"
+  ],
+  "author": "pingtux",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pingtux/kalkunet-core.git"
+  },
+  "homepage": "https://kalkunet.com",
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.5"
+  }
+}
