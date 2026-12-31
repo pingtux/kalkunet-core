@@ -1,3 +1,4 @@
+export * from "./binary/ieee754.js";
 export * from "./network/ipv4-cidr.js";
 export * from "./network/vlsm-allocator.js";
 export * from "./finance/reverse-fee.js";

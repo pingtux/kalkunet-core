@@ -43,6 +43,21 @@ const { sanitizedText, vault } = sanitizeSecrets("DB=postgres://admin:S3cr3t!@10
 const restored = restoreSecrets("Check host [IPV4_1] with [DB_SECRET_1]", vault);
 ```
 
+## Inspect a floating-point number
+
+```ts
+import { inspectIEEE754 } from "kalkunet-core";
+
+inspectIEEE754(-0).sign; // 1
+inspectIEEE754(1).ulp; // Number.EPSILON
+inspectIEEE754(1 + 2 ** -24, "single").value; // 1 after rounding to binary32
+```
+
+The default is double precision (binary64). The sign, exponent bits and stored
+mantissa bits describe the rounded value. The effective exponent includes the
+subnormal case and is `null` for zero, infinities and NaN. The ULP is the
+spacing at this magnitude. It is `Infinity` for either infinity and `NaN` for NaN.
+
 ## Development
 
 ```bash
